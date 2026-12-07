@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fnb-lockup-ink.svg" />
+    <img src="assets/fnb-lockup-paper.svg" alt="FNB · 简牍方章" width="520" />
+  </picture>
+</p>
+
 <div align="center">
 
 # FNB
